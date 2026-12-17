@@ -1,0 +1,605 @@
+{
+  "courses": [
+    {
+      "id": "CSE",
+      "name": "Computer Science and Engineering (CSE)",
+      "short_name": "CSE",
+      "degree": "B.E.",
+      "summary": "Core computing discipline covering algorithms, software architecture, operating systems, databases, networks, and AI foundations.",
+      "weights": {
+        "subjects": {
+          "computer science": 1.0,
+          "programming": 1.0,
+          "coding": 1.0,
+          "mathematics": 0.9,
+          "math": 0.9,
+          "maths": 0.9,
+          "logic": 0.85,
+          "physics": 0.45
+        },
+        "skills": {
+          "coding": 1.0,
+          "programming": 1.0,
+          "software": 0.95,
+          "problem-solving": 0.95,
+          "problem solving": 0.95,
+          "logical": 0.9,
+          "analytical": 0.85,
+          "algorithms": 0.95,
+          "debugging": 0.9,
+          "math": 0.8
+        },
+        "activities": {
+          "programming": 1.0,
+          "coding": 1.0,
+          "problem-solving": 0.95,
+          "problem solving": 0.95,
+          "mathematics": 0.85,
+          "software": 0.9,
+          "designing": 0.45
+        },
+        "fields": {
+          "software": 1.0,
+          "web": 0.9,
+          "cloud": 0.9,
+          "cybersecurity": 0.85,
+          "systems": 0.9,
+          "ai": 0.7,
+          "data": 0.65,
+          "app": 0.9,
+          "computer": 0.95
+        },
+        "careers": {
+          "software": 1.0,
+          "full-stack": 0.95,
+          "backend": 0.95,
+          "systems": 0.9,
+          "cloud": 0.85,
+          "sde": 1.0,
+          "developer": 0.95,
+          "tech": 0.8,
+          "ai": 0.65,
+          "architect": 0.85
+        },
+        "learning_style": {
+          "practical": 0.85,
+          "balanced": 1.0,
+          "theoretical": 0.75
+        }
+      },
+      "career_opportunities": [
+        "Software Development Engineer (SDE)",
+        "Systems & Cloud Architect",
+        "Full-Stack / Backend Engineer",
+        "Cybersecurity Analyst",
+        "Database & Distributed Systems Engineer"
+      ]
+    },
+    {
+      "id": "IT",
+      "name": "Information Technology (IT)",
+      "short_name": "IT",
+      "degree": "B.Tech.",
+      "summary": "Application-focused computing degree emphasizing software development, enterprise networks, web/cloud platforms, and information systems.",
+      "weights": {
+        "subjects": {
+          "computer science": 0.95,
+          "programming": 0.95,
+          "coding": 0.95,
+          "information": 0.9,
+          "mathematics": 0.75,
+          "math": 0.75,
+          "maths": 0.75
+        },
+        "skills": {
+          "coding": 0.95,
+          "programming": 0.95,
+          "software": 0.95,
+          "web": 0.95,
+          "communication": 0.8,
+          "problem-solving": 0.85,
+          "problem solving": 0.85,
+          "logical": 0.8,
+          "database": 0.9
+        },
+        "activities": {
+          "programming": 0.95,
+          "coding": 0.95,
+          "problem-solving": 0.85,
+          "problem solving": 0.85,
+          "designing": 0.65,
+          "mathematics": 0.7
+        },
+        "fields": {
+          "software": 1.0,
+          "web": 1.0,
+          "cloud": 0.95,
+          "network": 0.9,
+          "cybersecurity": 0.85,
+          "app": 0.95,
+          "ui": 0.75,
+          "data": 0.65
+        },
+        "careers": {
+          "software": 0.95,
+          "full-stack": 1.0,
+          "web": 1.0,
+          "cloud": 0.95,
+          "devops": 0.95,
+          "developer": 0.95,
+          "product": 0.8,
+          "it": 0.95
+        },
+        "learning_style": {
+          "practical": 1.0,
+          "balanced": 0.9,
+          "theoretical": 0.55
+        }
+      },
+      "career_opportunities": [
+        "Full-Stack Web & Mobile Developer",
+        "Cloud & DevOps Engineer",
+        "Enterprise Information Security Specialist",
+        "IT Solutions Architect",
+        "Product & QA Automation Engineer"
+      ]
+    },
+    {
+      "id": "AI & DS",
+      "name": "Artificial Intelligence and Data Science (AI & DS)",
+      "short_name": "AI & DS",
+      "degree": "B.Tech.",
+      "summary": "Interdisciplinary program blending statistical modeling, big data engineering, machine learning, and intelligent decision systems.",
+      "weights": {
+        "subjects": {
+          "mathematics": 1.0,
+          "math": 1.0,
+          "maths": 1.0,
+          "statistics": 1.0,
+          "computer science": 0.9,
+          "programming": 0.9,
+          "data": 0.95
+        },
+        "skills": {
+          "data": 1.0,
+          "statistics": 1.0,
+          "analytical": 0.95,
+          "math": 0.95,
+          "coding": 0.9,
+          "programming": 0.9,
+          "problem-solving": 0.9,
+          "problem solving": 0.9,
+          "python": 0.95
+        },
+        "activities": {
+          "mathematics": 1.0,
+          "programming": 0.9,
+          "problem-solving": 0.9,
+          "problem solving": 0.9,
+          "data": 1.0,
+          "analysis": 0.95
+        },
+        "fields": {
+          "data science": 1.0,
+          "data": 1.0,
+          "ai": 0.95,
+          "analytics": 1.0,
+          "ml": 0.9,
+          "machine learning": 0.9,
+          "software": 0.7
+        },
+        "careers": {
+          "data scientist": 1.0,
+          "data": 0.95,
+          "ai": 0.95,
+          "ml": 0.85,
+          "analytics": 0.95,
+          "business intelligence": 0.9,
+          "research": 0.8
+        },
+        "learning_style": {
+          "practical": 0.85,
+          "balanced": 1.0,
+          "theoretical": 0.85
+        }
+      },
+      "career_opportunities": [
+        "Data Scientist",
+        "Data & Analytics Engineer",
+        "AI Decision Systems Engineer",
+        "Business Intelligence Architect",
+        "Quantitative / Applied ML Analyst"
+      ]
+    },
+    {
+      "id": "AI & ML",
+      "name": "Artificial Intelligence and Machine Learning (AI & ML)",
+      "short_name": "AI & ML",
+      "degree": "B.E.",
+      "summary": "Specialized computing track focused on neural networks, deep learning, computer vision, NLP, and autonomous intelligent agents.",
+      "weights": {
+        "subjects": {
+          "mathematics": 1.0,
+          "math": 1.0,
+          "maths": 1.0,
+          "computer science": 0.95,
+          "programming": 0.95,
+          "logic": 0.9,
+          "statistics": 0.9
+        },
+        "skills": {
+          "coding": 0.95,
+          "programming": 0.95,
+          "math": 0.95,
+          "analytical": 0.9,
+          "logical": 0.9,
+          "problem-solving": 0.9,
+          "problem solving": 0.9,
+          "python": 0.95,
+          "algorithms": 0.95
+        },
+        "activities": {
+          "programming": 0.95,
+          "mathematics": 0.95,
+          "problem-solving": 0.9,
+          "problem solving": 0.9,
+          "ai": 1.0
+        },
+        "fields": {
+          "ai": 1.0,
+          "ml": 1.0,
+          "machine learning": 1.0,
+          "deep learning": 1.0,
+          "data": 0.85,
+          "robotics": 0.75,
+          "software": 0.75
+        },
+        "careers": {
+          "ml": 1.0,
+          "ai": 1.0,
+          "machine learning": 1.0,
+          "deep learning": 1.0,
+          "nlp": 0.95,
+          "vision": 0.95,
+          "research": 0.9,
+          "data scientist": 0.85
+        },
+        "learning_style": {
+          "practical": 0.85,
+          "balanced": 1.0,
+          "theoretical": 0.9
+        }
+      },
+      "career_opportunities": [
+        "Machine Learning Engineer",
+        "AI Research & Applied Scientist",
+        "Computer Vision / NLP Engineer",
+        "Autonomous Systems Software Engineer",
+        "Generative AI Solutions Architect"
+      ]
+    },
+    {
+      "id": "ECE",
+      "name": "Electronics and Communication Engineering (ECE)",
+      "short_name": "ECE",
+      "degree": "B.E.",
+      "summary": "Versatile hardware-and-software bridge covering VLSI chip design, embedded systems, signal processing, IoT, and wireless networks.",
+      "weights": {
+        "subjects": {
+          "physics": 0.95,
+          "electronics": 1.0,
+          "mathematics": 0.85,
+          "math": 0.85,
+          "maths": 0.85,
+          "computer science": 0.65
+        },
+        "skills": {
+          "circuit": 1.0,
+          "electronics": 1.0,
+          "hardware": 1.0,
+          "tinkering": 0.9,
+          "analytical": 0.85,
+          "problem-solving": 0.85,
+          "problem solving": 0.85,
+          "coding": 0.65,
+          "embedded": 1.0
+        },
+        "activities": {
+          "electronics": 1.0,
+          "circuit": 1.0,
+          "problem-solving": 0.8,
+          "problem solving": 0.8,
+          "programming": 0.6,
+          "mathematics": 0.8,
+          "machines": 0.55
+        },
+        "fields": {
+          "electronics": 1.0,
+          "embedded": 1.0,
+          "vlsi": 1.0,
+          "iot": 0.95,
+          "communication": 0.95,
+          "robotics": 0.85,
+          "chip": 1.0,
+          "semiconductor": 1.0,
+          "telecommunications": 0.95
+        },
+        "careers": {
+          "electronics": 1.0,
+          "chip": 1.0,
+          "vlsi": 1.0,
+          "embedded": 1.0,
+          "iot": 0.95,
+          "hardware": 0.95,
+          "telecom": 0.9,
+          "robotics": 0.8,
+          "core": 0.85
+        },
+        "learning_style": {
+          "practical": 0.9,
+          "balanced": 1.0,
+          "theoretical": 0.75
+        }
+      },
+      "career_opportunities": [
+        "VLSI / Semiconductor Design Engineer",
+        "Embedded Systems & Firmware Engineer",
+        "IoT & Hardware Architect",
+        "RF & Wireless Communication Engineer",
+        "Signal Processing & Robotics Engineer"
+      ]
+    },
+    {
+      "id": "EEE",
+      "name": "Electrical and Electronics Engineering (EEE)",
+      "short_name": "EEE",
+      "degree": "B.E.",
+      "summary": "Core electrical engineering focused on power generation, smart grids, electric vehicles, power electronics, and control systems.",
+      "weights": {
+        "subjects": {
+          "physics": 1.0,
+          "electronics": 0.9,
+          "electrical": 1.0,
+          "mathematics": 0.85,
+          "math": 0.85,
+          "maths": 0.85
+        },
+        "skills": {
+          "circuit": 0.95,
+          "electrical": 1.0,
+          "hardware": 0.9,
+          "electronics": 0.85,
+          "analytical": 0.85,
+          "problem-solving": 0.8,
+          "problem solving": 0.8
+        },
+        "activities": {
+          "electronics": 0.9,
+          "machines": 0.8,
+          "mathematics": 0.8,
+          "problem-solving": 0.8,
+          "problem solving": 0.8
+        },
+        "fields": {
+          "power": 1.0,
+          "electrical": 1.0,
+          "ev": 1.0,
+          "electric vehicle": 1.0,
+          "energy": 1.0,
+          "renewable": 0.95,
+          "control": 0.9,
+          "automation": 0.85,
+          "electronics": 0.8
+        },
+        "careers": {
+          "electrical": 1.0,
+          "energy": 1.0,
+          "power": 1.0,
+          "ev": 0.95,
+          "automation": 0.85,
+          "core": 0.85
+        },
+        "learning_style": {
+          "practical": 0.9,
+          "balanced": 1.0,
+          "theoretical": 0.75
+        }
+      },
+      "career_opportunities": [
+        "Power Systems & Smart Grid Engineer",
+        "Electric Vehicle (EV) Powertrain Engineer",
+        "Control & Industrial Automation Engineer",
+        "Renewable Energy Systems Engineer",
+        "Power Electronics & Drives Specialist"
+      ]
+    },
+    {
+      "id": "Mechanical",
+      "name": "Mechanical Engineering",
+      "short_name": "Mechanical",
+      "degree": "B.E.",
+      "summary": "Foundational engineering discipline covering thermodynamics, CAD/CAM design, robotics, manufacturing, and automotive/aerospace systems.",
+      "weights": {
+        "subjects": {
+          "physics": 1.0,
+          "mechanics": 1.0,
+          "drawing": 0.95,
+          "mathematics": 0.8,
+          "math": 0.8,
+          "maths": 0.8
+        },
+        "skills": {
+          "mechanical": 1.0,
+          "hands-on": 1.0,
+          "design": 0.95,
+          "cad": 0.95,
+          "machines": 1.0,
+          "problem-solving": 0.8,
+          "problem solving": 0.8
+        },
+        "activities": {
+          "machines": 1.0,
+          "working with machines": 1.0,
+          "designing": 0.9,
+          "problem-solving": 0.75,
+          "problem solving": 0.75
+        },
+        "fields": {
+          "automotive": 1.0,
+          "aerospace": 0.95,
+          "manufacturing": 1.0,
+          "robotics": 0.9,
+          "mechatronics": 0.95,
+          "thermal": 0.9,
+          "cad": 0.95,
+          "machines": 1.0
+        },
+        "careers": {
+          "mechanical": 1.0,
+          "robotics": 0.9,
+          "automotive": 1.0,
+          "aerospace": 0.95,
+          "design": 0.85,
+          "manufacturing": 0.95,
+          "core": 0.85
+        },
+        "learning_style": {
+          "practical": 1.0,
+          "balanced": 0.9,
+          "theoretical": 0.55
+        }
+      },
+      "career_opportunities": [
+        "Mechanical Design & CAD Engineer",
+        "Robotics & Mechatronics Engineer",
+        "Automotive / EV Mechanical Engineer",
+        "Aerospace Propulsion & Structural Engineer",
+        "Manufacturing & Industrial Operations Lead"
+      ]
+    },
+    {
+      "id": "Civil",
+      "name": "Civil Engineering",
+      "short_name": "Civil",
+      "degree": "B.E.",
+      "summary": "Infrastructure engineering focused on structural design, smart cities, geotechnical systems, transportation, and sustainable construction.",
+      "weights": {
+        "subjects": {
+          "drawing": 1.0,
+          "physics": 0.9,
+          "mechanics": 0.95,
+          "mathematics": 0.8,
+          "math": 0.8,
+          "maths": 0.8,
+          "geography": 0.75
+        },
+        "skills": {
+          "design": 0.95,
+          "planning": 0.95,
+          "spatial": 0.95,
+          "hands-on": 0.85,
+          "cad": 0.85,
+          "problem-solving": 0.75,
+          "problem solving": 0.75
+        },
+        "activities": {
+          "designing": 1.0,
+          "infrastructure": 1.0,
+          "machines": 0.65,
+          "problem-solving": 0.7,
+          "problem solving": 0.7
+        },
+        "fields": {
+          "construction": 1.0,
+          "smart cities": 1.0,
+          "infrastructure": 1.0,
+          "structural": 1.0,
+          "architecture": 0.9,
+          "environmental": 0.85,
+          "urban": 0.95
+        },
+        "careers": {
+          "civil": 1.0,
+          "structural": 1.0,
+          "construction": 1.0,
+          "urban": 0.95,
+          "infrastructure": 1.0,
+          "architect": 0.8
+        },
+        "learning_style": {
+          "practical": 0.95,
+          "balanced": 0.95,
+          "theoretical": 0.6
+        }
+      },
+      "career_opportunities": [
+        "Structural & Bridge Design Engineer",
+        "Urban Infrastructure & Smart City Planner",
+        "Construction Project Manager",
+        "Geotechnical & Environmental Engineer",
+        "Transportation Systems Engineer"
+      ]
+    },
+    {
+      "id": "Biotechnology",
+      "name": "Biotechnology",
+      "short_name": "Biotechnology",
+      "degree": "B.Tech.",
+      "summary": "Bio-engineering program uniting molecular biology, genetics, bioprocess engineering, pharmaceuticals, and bioinformatics.",
+      "weights": {
+        "subjects": {
+          "biology": 1.0,
+          "chemistry": 1.0,
+          "biotech": 1.0,
+          "science": 0.85,
+          "physics": 0.4
+        },
+        "skills": {
+          "lab": 1.0,
+          "research": 1.0,
+          "bio": 1.0,
+          "analysis": 0.9,
+          "chemistry": 0.95,
+          "experiment": 0.95
+        },
+        "activities": {
+          "lab": 1.0,
+          "science": 0.95,
+          "experiment": 1.0,
+          "problem-solving": 0.65,
+          "problem solving": 0.65
+        },
+        "fields": {
+          "genetics": 1.0,
+          "healthcare": 1.0,
+          "biotech": 1.0,
+          "pharma": 1.0,
+          "medical": 0.95,
+          "bio": 1.0,
+          "environment": 0.8
+        },
+        "careers": {
+          "biotech": 1.0,
+          "pharma": 1.0,
+          "researcher": 0.95,
+          "genetics": 1.0,
+          "healthcare": 0.95,
+          "clinical": 0.95,
+          "bioinformatics": 0.9
+        },
+        "learning_style": {
+          "practical": 0.9,
+          "balanced": 0.95,
+          "theoretical": 0.9
+        }
+      },
+      "career_opportunities": [
+        "Bioprocess & Biomanufacturing Engineer",
+        "Genetic & Molecular Research Scientist",
+        "Pharmaceutical R&D Specialist",
+        "Bioinformatics & Computational Biology Analyst",
+        "Clinical & Medical Diagnostics Engineer"
+      ]
+    }
+  ]
+}

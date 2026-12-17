@@ -1,0 +1,429 @@
+{
+  "metadata": {
+    "dataset_name": "Top 10 Selected Engineering Colleges in Tamil Nadu (TNEA Reference)",
+    "cutoff_scale": 200,
+    "category_reference": "OC (Open Competition - General Academic)",
+    "academic_year": "2024-25 (TNEA 2024)",
+    "note": "Reference cutoffs reflect TNEA 2024 General Academic Open Competition (OC) closing marks out of 200. Community categories (BC, BCM, MBC, SC, SCA, ST) generally have lower closing cutoffs."
+  },
+  "colleges": [
+    {
+      "id": "ceg",
+      "tnea_code": "0001",
+      "name": "College of Engineering, Guindy (CEG), Anna University",
+      "location": "Guindy, Chennai, Tamil Nadu",
+      "institution_type": "University Department (State Government)",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 48000,
+      "annual_fee_max": 55000,
+      "fee_display": "₹48,000 – ₹55,000/year (Regular TNEA quota)",
+      "fee_verified": true,
+      "website": "https://ceg.annauniv.edu/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 200.0
+        },
+        "IT": {
+          "official_branch_name": "B.Tech. Information Technology (Self-Supporting)",
+          "cutoff_oc": 198.5
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 199.5
+        },
+        "EEE": {
+          "official_branch_name": "B.E. Electrical and Electronics Engineering",
+          "cutoff_oc": 198.0
+        },
+        "Mechanical": {
+          "official_branch_name": "B.E. Mechanical Engineering",
+          "cutoff_oc": 195.0
+        },
+        "Civil": {
+          "official_branch_name": "B.E. Civil Engineering",
+          "cutoff_oc": 195.0
+        }
+      }
+    },
+    {
+      "id": "mit",
+      "tnea_code": "0004",
+      "name": "Madras Institute of Technology (MIT), Anna University",
+      "location": "Chromepet, Chennai, Tamil Nadu",
+      "institution_type": "University Department (State Government)",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 48000,
+      "annual_fee_max": 55000,
+      "fee_display": "₹48,000 – ₹55,000/year (Regular TNEA quota)",
+      "fee_verified": true,
+      "website": "https://www.mitindia.edu/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 199.0
+        },
+        "IT": {
+          "official_branch_name": "B.Tech. Information Technology (Self-Supporting)",
+          "cutoff_oc": 197.25
+        },
+        "AI & DS": {
+          "official_branch_name": "B.Tech. Artificial Intelligence and Data Science (Self-Supporting)",
+          "cutoff_oc": 198.0
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 198.0
+        }
+      }
+    },
+    {
+      "id": "psg_tech",
+      "tnea_code": "2006",
+      "name": "PSG College of Technology",
+      "location": "Peelamedu, Coimbatore, Tamil Nadu",
+      "institution_type": "Government-Aided Autonomous",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 25000,
+      "annual_fee_max": 95000,
+      "fee_display": "₹25,000 – ₹35,000/year (Aided); ₹85,000 – ₹95,000/year (Self-Supporting)",
+      "fee_verified": true,
+      "website": "https://www.psgtech.edu/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 199.0
+        },
+        "IT": {
+          "official_branch_name": "B.Tech. Information Technology (Self-Supporting)",
+          "cutoff_oc": 197.5
+        },
+        "AI & ML": {
+          "official_branch_name": "B.E. Computer Science and Engineering (AI & ML)",
+          "cutoff_oc": 198.0
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 196.0
+        },
+        "EEE": {
+          "official_branch_name": "B.E. Electrical and Electronics Engineering",
+          "cutoff_oc": 194.5
+        },
+        "Mechanical": {
+          "official_branch_name": "B.E. Mechanical Engineering",
+          "cutoff_oc": 191.0
+        },
+        "Civil": {
+          "official_branch_name": "B.E. Civil Engineering",
+          "cutoff_oc": 191.0
+        },
+        "Biotechnology": {
+          "official_branch_name": "B.Tech. Biotechnology (Self-Supporting)",
+          "cutoff_oc": 192.5
+        }
+      }
+    },
+    {
+      "id": "ssn",
+      "tnea_code": "1315",
+      "name": "Sri Sivasubramaniya Nadar (SSN) College of Engineering",
+      "location": "Kalavakkam, Chennai, Tamil Nadu",
+      "institution_type": "Private Autonomous",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 55000,
+      "annual_fee_max": 60000,
+      "fee_display": "₹55,000 – ₹60,000/year (TNEA Government Quota)",
+      "fee_verified": true,
+      "website": "https://www.ssn.edu.in/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 199.0
+        },
+        "IT": {
+          "official_branch_name": "B.Tech. Information Technology",
+          "cutoff_oc": 198.0
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 197.5
+        },
+        "EEE": {
+          "official_branch_name": "B.E. Electrical and Electronics Engineering",
+          "cutoff_oc": 196.0
+        },
+        "Mechanical": {
+          "official_branch_name": "B.E. Mechanical Engineering",
+          "cutoff_oc": 192.0
+        },
+        "Civil": {
+          "official_branch_name": "B.E. Civil Engineering",
+          "cutoff_oc": 188.5
+        }
+      }
+    },
+    {
+      "id": "cit_cbe",
+      "tnea_code": "2007",
+      "name": "Coimbatore Institute of Technology (CIT)",
+      "location": "Civil Aerodrome Post, Coimbatore, Tamil Nadu",
+      "institution_type": "Government-Aided Autonomous",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 35000,
+      "annual_fee_max": 55000,
+      "fee_display": "₹35,000 – ₹55,000/year (Government-Aided / TNEA Quota)",
+      "fee_verified": true,
+      "website": "https://www.cit.edu.in/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 192.0
+        },
+        "IT": {
+          "official_branch_name": "B.Tech. Information Technology (Self-Supporting)",
+          "cutoff_oc": 193.0
+        },
+        "AI & DS": {
+          "official_branch_name": "B.Tech. Artificial Intelligence and Data Science (Self-Supporting)",
+          "cutoff_oc": 195.5
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 187.0
+        },
+        "EEE": {
+          "official_branch_name": "B.E. Electrical and Electronics Engineering",
+          "cutoff_oc": 191.0
+        },
+        "Mechanical": {
+          "official_branch_name": "B.E. Mechanical Engineering",
+          "cutoff_oc": 185.5
+        },
+        "Civil": {
+          "official_branch_name": "B.E. Civil Engineering",
+          "cutoff_oc": 184.5
+        }
+      }
+    },
+    {
+      "id": "gct",
+      "tnea_code": "2005",
+      "name": "Government College of Technology (GCT)",
+      "location": "Thadagam Road, Coimbatore, Tamil Nadu",
+      "institution_type": "State Government Autonomous",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 25000,
+      "annual_fee_max": 35000,
+      "fee_display": "₹25,000 – ₹35,000/year (State Government Quota)",
+      "fee_verified": true,
+      "website": "https://www.gct.ac.in/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 196.0
+        },
+        "IT": {
+          "official_branch_name": "B.Tech. Information Technology",
+          "cutoff_oc": 195.0
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 195.5
+        },
+        "EEE": {
+          "official_branch_name": "B.E. Electrical and Electronics Engineering",
+          "cutoff_oc": 192.5
+        },
+        "Mechanical": {
+          "official_branch_name": "B.E. Mechanical Engineering",
+          "cutoff_oc": 184.5
+        },
+        "Civil": {
+          "official_branch_name": "B.E. Civil Engineering",
+          "cutoff_oc": 185.5
+        },
+        "Biotechnology": {
+          "official_branch_name": "B.Tech. Industrial Biotechnology",
+          "cutoff_oc": 174.0
+        }
+      }
+    },
+    {
+      "id": "tce",
+      "tnea_code": "5008",
+      "name": "Thiagarajar College of Engineering (TCE)",
+      "location": "Thiruparankundram, Madurai, Tamil Nadu",
+      "institution_type": "Government-Aided Autonomous",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 17200,
+      "annual_fee_max": 82000,
+      "fee_display": "₹17,200/year (Aided); ₹82,000/year (Self-Supporting)",
+      "fee_verified": true,
+      "website": "https://www.tce.edu/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 196.5
+        },
+        "IT": {
+          "official_branch_name": "B.Tech. Information Technology (Self-Supporting)",
+          "cutoff_oc": 194.0
+        },
+        "AI & ML": {
+          "official_branch_name": "B.E. Computer Science and Engineering (AI & ML)",
+          "cutoff_oc": 195.0
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 195.0
+        },
+        "EEE": {
+          "official_branch_name": "B.E. Electrical and Electronics Engineering",
+          "cutoff_oc": 192.5
+        },
+        "Mechanical": {
+          "official_branch_name": "B.E. Mechanical Engineering",
+          "cutoff_oc": 187.5
+        },
+        "Civil": {
+          "official_branch_name": "B.E. Civil Engineering",
+          "cutoff_oc": 191.0
+        }
+      }
+    },
+    {
+      "id": "psg_itech",
+      "tnea_code": "2377",
+      "name": "PSG Institute of Technology and Applied Research (PSG iTech)",
+      "location": "Neelambur, Coimbatore, Tamil Nadu",
+      "institution_type": "Private Autonomous",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 135000,
+      "annual_fee_max": 140000,
+      "fee_display": "₹1,35,000 – ₹1,40,000/year (TNEA Counselling Quota)",
+      "fee_verified": true,
+      "website": "https://www.psgitech.ac.in/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 196.0
+        },
+        "AI & DS": {
+          "official_branch_name": "B.Tech. Artificial Intelligence and Data Science",
+          "cutoff_oc": 195.0
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 195.0
+        },
+        "EEE": {
+          "official_branch_name": "B.E. Electrical and Electronics Engineering",
+          "cutoff_oc": 193.0
+        },
+        "Mechanical": {
+          "official_branch_name": "B.E. Mechanical Engineering",
+          "cutoff_oc": 181.5
+        },
+        "Civil": {
+          "official_branch_name": "B.E. Civil Engineering",
+          "cutoff_oc": 181.0
+        }
+      }
+    },
+    {
+      "id": "kct",
+      "tnea_code": "2712",
+      "name": "Kumaraguru College of Technology (KCT)",
+      "location": "Saravanampatti, Coimbatore, Tamil Nadu",
+      "institution_type": "Private Autonomous",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 135000,
+      "annual_fee_max": 160000,
+      "fee_display": "₹1,60,000/year (General TNEA); ₹1,35,000/year (First Graduate)",
+      "fee_verified": true,
+      "website": "https://www.kct.ac.in/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 195.0
+        },
+        "IT": {
+          "official_branch_name": "B.Tech. Information Technology",
+          "cutoff_oc": 192.5
+        },
+        "AI & DS": {
+          "official_branch_name": "B.Tech. Artificial Intelligence and Data Science",
+          "cutoff_oc": 192.5
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 193.0
+        },
+        "EEE": {
+          "official_branch_name": "B.E. Electrical and Electronics Engineering",
+          "cutoff_oc": 186.5
+        },
+        "Mechanical": {
+          "official_branch_name": "B.E. Mechanical Engineering",
+          "cutoff_oc": 177.0
+        },
+        "Civil": {
+          "official_branch_name": "B.E. Civil Engineering",
+          "cutoff_oc": 165.0
+        },
+        "Biotechnology": {
+          "official_branch_name": "B.Tech. Biotechnology",
+          "cutoff_oc": 186.0
+        }
+      }
+    },
+    {
+      "id": "cit_chennai",
+      "tnea_code": "1399",
+      "name": "Chennai Institute of Technology (CIT)",
+      "location": "Kundrathur, Chennai, Tamil Nadu",
+      "institution_type": "Private Autonomous",
+      "academic_year": "2024-25 (TNEA 2024)",
+      "annual_fee_min": 55000,
+      "annual_fee_max": 87000,
+      "fee_display": "₹55,000/year (TNEA Government Quota baseline)",
+      "fee_verified": true,
+      "website": "https://www.citchennai.edu.in/",
+      "branches": {
+        "CSE": {
+          "official_branch_name": "B.E. Computer Science and Engineering",
+          "cutoff_oc": 195.5
+        },
+        "IT": {
+          "official_branch_name": "B.Tech. Information Technology",
+          "cutoff_oc": 194.0
+        },
+        "AI & DS": {
+          "official_branch_name": "B.Tech. Artificial Intelligence and Data Science",
+          "cutoff_oc": 193.5
+        },
+        "AI & ML": {
+          "official_branch_name": "B.E. Computer Science and Engineering (AI & ML)",
+          "cutoff_oc": 192.0
+        },
+        "ECE": {
+          "official_branch_name": "B.E. Electronics and Communication Engineering",
+          "cutoff_oc": 193.0
+        },
+        "EEE": {
+          "official_branch_name": "B.E. Electrical and Electronics Engineering",
+          "cutoff_oc": 187.0
+        },
+        "Mechanical": {
+          "official_branch_name": "B.E. Mechanical Engineering",
+          "cutoff_oc": 184.0
+        },
+        "Civil": {
+          "official_branch_name": "B.E. Civil Engineering",
+          "cutoff_oc": 183.5
+        }
+      }
+    }
+  ]
+}

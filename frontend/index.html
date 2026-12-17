@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerCompass – Course & Top 10 Tamil Nadu College Chatbot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Header -->
+    <header class="top-header">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </div>
+        <div>
+          <h1>CareerCompass</h1>
+          <p class="subtitle">Intelligent Engineering Course &amp; Top 10 Tamil Nadu TNEA Advisor</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="restartBtn" class="btn-secondary" type="button" title="Restart Assessment">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+          Restart Assessment
+        </button>
+      </div>
+    </header>
+
+    <!-- Progress Bar -->
+    <section class="progress-banner" aria-label="Assessment Progress">
+      <div class="progress-meta">
+        <span id="progressPhase" class="phase-pill">Engine 1: Course Discovery</span>
+        <span id="progressLabel" class="progress-text">Step 1 of 6</span>
+      </div>
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </section>
+
+    <!-- Main Split Layout -->
+    <main class="workspace">
+      <!-- Left: Chat Column -->
+      <section class="chat-panel" aria-label="Career Counselling Conversation">
+        <div id="chatMessages" class="chat-messages"></div>
+
+        <!-- Typing Indicator -->
+        <div id="typingIndicator" class="typing-row hidden" aria-live="polite">
+          <div class="avatar bot-avatar">CC</div>
+          <div class="typing-bubble">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <!-- Suggested Quick Replies -->
+        <div id="suggestionsBar" class="suggestions-bar" aria-label="Suggested responses"></div>
+
+        <!-- Input Bar -->
+        <form id="chatForm" class="chat-input-bar" autocomplete="off">
+          <input
+            id="userInput"
+            type="text"
+            class="chat-input"
+            placeholder="Type your response or pick a suggested answer..."
+            aria-label="Your answer"
+          />
+          <button id="sendBtn" class="btn-primary" type="submit">
+            <span>Send</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+      </section>
+
+      <!-- Right: Insights, Profile & Recommendation Cards -->
+      <aside class="insights-panel" aria-label="Recommendations and Profile Summary">
+        <div class="panel-card" id="answersCard">
+          <div class="panel-card-header">
+            <h2>Your Responses</h2>
+            <span class="badge-soft">Editable</span>
+          </div>
+          <p class="panel-hint" id="answersEmptyHint">
+            Your answers will appear here as you chat. Click <strong>Edit</strong> next to any answer to update it anytime.
+          </p>
+          <ul id="recordedAnswersList" class="answers-list"></ul>
+        </div>
+
+        <div id="courseResultsSection" class="results-section hidden">
+          <div class="section-heading">
+            <h2>Top 3 Recommended Courses</h2>
+            <span class="engine-badge">Engine 1</span>
+          </div>
+          <div id="profileSummaryBox" class="profile-summary-box"></div>
+          <div id="courseCardsContainer" class="cards-stack"></div>
+        </div>
+
+        <div id="collegeResultsSection" class="results-section hidden">
+          <div class="section-heading">
+            <h2>Top 10 Tamil Nadu College Outlook</h2>
+            <span class="engine-badge">Engine 2</span>
+          </div>
+          <div id="collegeMetaNotice" class="college-meta-notice"></div>
+          <div id="collegeCardsContainer" class="cards-stack"></div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Edit Answer Modal -->
+  <div id="editModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+    <div class="modal-card">
+      <h3 id="editModalTitle">Edit Your Answer</h3>
+      <p id="editModalLabel" class="modal-label"></p>
+      <input id="editModalInput" type="text" class="modal-input" />
+      <div id="editModalError" class="modal-error hidden"></div>
+      <div class="modal-actions">
+        <button id="editCancelBtn" class="btn-secondary" type="button">Cancel</button>
+        <button id="editSaveBtn" class="btn-primary" type="button">Save &amp; Update</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
