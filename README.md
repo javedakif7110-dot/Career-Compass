@@ -1,3 +1,4 @@
+"MY FIRST AI CHATBOT !!" 🥳
 # CareerCompass – Intelligent Course & Top 10 College Recommendation Chatbot
 
 CareerCompass is a full-stack interactive career counselling web application built with **HTML5**, **CSS3**, **JavaScript**, and **Python FastAPI**.
